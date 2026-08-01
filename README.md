@@ -47,7 +47,7 @@ Two linked datasets, joined on Order ID:
 
 ## Dashboard Preview
 
-![Dashboard](images/dashboard-preview.png)
+![Dashboard](Ecommerce-Sales-Dashboard-main/images/dashboard-preview.png)
 
 ## Limitations
 
